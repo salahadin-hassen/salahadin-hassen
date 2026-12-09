@@ -2,8 +2,6 @@
 
 <div align="center">
 
-<a href="https://sahelyon.com"><img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=22&duration=2800&pause=900&color=D62D1F&center=true&vCenter=true&width=640&lines=I+build+full-stack+web+apps;I+connect+the+tools+your+business+runs+on;I+automate+the+repetitive+parts+with+AI;Real-time+3D+on+the+web%2C+too" alt="I build full-stack web apps, connect your tools and automate with AI"></a>
-
 **Full-stack developer: web apps, API integrations and AI automation.**<br>
 I build the product, connect the tools a business already relies on, and automate the repetitive parts.
 
