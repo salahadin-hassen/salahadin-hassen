@@ -110,11 +110,6 @@ Fourteen landing pages, video heroes, canvas experiments and footers, each live 
 <img src="https://streak-stats.demolab.com?user=salahadin-hassen&theme=dark&background=0f172a&border=1e293b&ring=d62d1f&fire=d62d1f&currStreakNum=f8fafc&sideNums=f8fafc&currStreakLabel=d62d1f&sideLabels=94a3b8&dates=94a3b8&stroke=1e293b&border_radius=12" alt="Contribution streak" width="790">
 </div>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/salahadin-hassen/salahadin-hassen/output/snake-dark.svg">
-  <img alt="Contribution graph being eaten by a snake" src="https://raw.githubusercontent.com/salahadin-hassen/salahadin-hassen/output/snake.svg" width="100%">
-</picture>
-
 <div align="center">
 
 **Have a project in mind?** [Email me](mailto:salahadinhassen65@gmail.com) or [message me on Telegram](https://t.me/Voyager_557).
