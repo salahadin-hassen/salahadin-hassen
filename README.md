@@ -1,6 +1,8 @@
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,100:d62d1f&height=200&section=header&text=Salahadin%20H.&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Full-stack%20%C2%B7%20APIs%20%C2%B7%20AI%20automation&descAlignY=58&descSize=18" width="100%" alt="Salahadin H.">
+
 <div align="center">
 
-# Salahadin H.
+<a href="https://sahelyon.com"><img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=22&duration=2800&pause=900&color=D62D1F&center=true&vCenter=true&width=640&lines=I+build+full-stack+web+apps;I+connect+the+tools+your+business+runs+on;I+automate+the+repetitive+parts+with+AI;Real-time+3D+on+the+web%2C+too" alt="I build full-stack web apps, connect your tools and automate with AI"></a>
 
 **Full-stack developer: web apps, API integrations and AI automation.**<br>
 I build the product, connect the tools a business already relies on, and automate the repetitive parts.
@@ -101,8 +103,17 @@ Fourteen landing pages, video heroes, canvas experiments and footers, each live 
 | **Integrations & automation** | APIs, webhooks, n8n workflows, LLM-assisted processing, scraping and data pipelines |
 | **Bots** | Telegram bots with payments, queues and admin dashboards |
 
+## Activity
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/salahadin-hassen/salahadin-hassen/output/snake-dark.svg">
+  <img alt="Contribution graph being eaten by a snake" src="https://raw.githubusercontent.com/salahadin-hassen/salahadin-hassen/output/snake.svg" width="100%">
+</picture>
+
 <div align="center">
 
 **Have a project in mind?** [Email me](mailto:salahadinhassen65@gmail.com) or [message me on Telegram](https://t.me/Voyager_557).
 
 </div>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:d62d1f,100:0f172a&height=110&section=footer" width="100%" alt="">
