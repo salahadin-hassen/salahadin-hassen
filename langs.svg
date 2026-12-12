@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="395" height="234" viewBox="0 0 395 234" role="img" aria-label="Top languages">
+<style>
+  text { font-family: -apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif; }
+  .title { font-size: 17px; font-weight: 700; fill: #f8fafc; }
+  .label { font-size: 13px; fill: #94a3b8; }
+  .value { font-size: 14px; font-weight: 700; fill: #f8fafc; }
+  .row { animation: in .5s ease-out both; }
+  .bar { animation: grow .9s cubic-bezier(.2,.8,.2,1) both; }
+  .pulse { animation: pulse 2.4s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }
+  @keyframes in { from { opacity: 0; transform: translateX(-8px); } to { opacity: 1; transform: none; } }
+  @keyframes grow { from { transform: scaleX(0); } to { transform: scaleX(1); } }
+  @keyframes pulse { 0%,100% { opacity: 1; } 50% { opacity: .35; } }
+</style>
+<rect x=".5" y=".5" width="394" height="233" rx="12" fill="#0f172a" stroke="#1e293b"/>
+<circle class="pulse" cx="28" cy="31" r="5" fill="#d62d1f"/>
+<text class="title" x="42" y="37">Top languages</text>
+<clipPath id="r"><rect x="24" y="58" width="347" height="8" rx="4"/></clipPath><rect x="24" y="58" width="347" height="8" rx="4" fill="#1e293b"/><g clip-path="url(#r)"><rect class="bar" style="animation-delay:0.10s;transform-origin:24.0px 0" x="24.0" y="58" width="114.2" height="8" fill="#3572A5"/><rect class="bar" style="animation-delay:0.18s;transform-origin:138.2px 0" x="138.2" y="58" width="81.2" height="8" fill="#3178c6"/><rect class="bar" style="animation-delay:0.26s;transform-origin:219.4px 0" x="219.4" y="58" width="64.4" height="8" fill="#f1e05a"/><rect class="bar" style="animation-delay:0.34s;transform-origin:283.8px 0" x="283.8" y="58" width="50.6" height="8" fill="#00B4AB"/><rect class="bar" style="animation-delay:0.42s;transform-origin:334.4px 0" x="334.4" y="58" width="26.7" height="8" fill="#e34c26"/><rect class="bar" style="animation-delay:0.50s;transform-origin:361.1px 0" x="361.1" y="58" width="9.9" height="8" fill="#663399"/></g>
+<g class="row" style="animation-delay:0.50s"><circle cx="29" cy="104" r="5" fill="#3572A5"/><text class="label" x="40" y="108"><tspan fill="#f8fafc">Python</tspan> 32.9%</text></g>
+<g class="row" style="animation-delay:0.60s"><circle cx="209" cy="104" r="5" fill="#3178c6"/><text class="label" x="220" y="108"><tspan fill="#f8fafc">TypeScript</tspan> 23.4%</text></g>
+<g class="row" style="animation-delay:0.70s"><circle cx="29" cy="144" r="5" fill="#f1e05a"/><text class="label" x="40" y="148"><tspan fill="#f8fafc">JavaScript</tspan> 18.6%</text></g>
+<g class="row" style="animation-delay:0.80s"><circle cx="209" cy="144" r="5" fill="#00B4AB"/><text class="label" x="220" y="148"><tspan fill="#f8fafc">Dart</tspan> 14.6%</text></g>
+<g class="row" style="animation-delay:0.90s"><circle cx="29" cy="184" r="5" fill="#e34c26"/><text class="label" x="40" y="188"><tspan fill="#f8fafc">HTML</tspan> 7.7%</text></g>
+<g class="row" style="animation-delay:1.00s"><circle cx="209" cy="184" r="5" fill="#663399"/><text class="label" x="220" y="188"><tspan fill="#f8fafc">CSS</tspan> 2.9%</text></g>
+</svg>
